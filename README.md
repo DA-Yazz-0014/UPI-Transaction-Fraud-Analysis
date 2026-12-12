@@ -1,83 +1,154 @@
 
-# UPI Transaction & Fraud Detection Analysis
+# UPI Transaction Analysis Using SQL, Python & Power BI
 
-## Project Overview
-An end-to-end data analytics project focused on analyzing UPI transactions, identifying fraud patterns, evaluating transaction performance, and generating actionable business insights.
+**Career247 Data Analytics with GenAI — Capstone Project**
 
-The project covers the complete analytics workflow, from data validation and relational database design to SQL analysis, Python-based statistical analysis, and interactive Power BI dashboards.
+An end-to-end data analytics project focused on analyzing UPI transaction performance, identifying fraud patterns, investigating operational bottlenecks, and generating business insights using SQL, Python, Excel, and Power BI.
 
-## Project Objectives
-- Analyze UPI transaction performance and trends.
-- Identify fraudulent transaction patterns and associated risk factors.
-- Examine transaction success and failure rates.
-- Analyze customer, merchant, and device-related transaction patterns.
-- Develop actionable recommendations to support business decision-making.
+---
 
-## Dataset Overview
-- Processed 100,000+ transaction records.
-- Designed a relational database consisting of 7 tables.
-- Used primary key and foreign key relationships to structure the database.
-- Performed data validation and consistency checks.
+## 📌 Project Overview
 
-## Tools & Technologies
-- **SQL & MySQL:** Database design, data validation, and business analysis.
-- **Python:** Data cleaning, exploratory data analysis (EDA), and statistical analysis.
-- **Libraries:** Pandas, NumPy, Matplotlib, and Seaborn.
-- **Excel:** Data validation and analysis.
-- **Power BI:** Interactive dashboards and business performance visualization.
-- **Jupyter Notebook:** Python analysis and documentation.
+This project analyzes **100,000 UPI transaction records** across **7 interconnected relational tables**. It combines database management, exploratory data analysis, statistical testing, and interactive dashboards to understand transaction performance and fraud-related risks.
 
-## Project Workflow
+## 🎯 Business Objectives
 
-### 1. Data Validation & Preparation
-- Validated transaction datasets and checked data consistency.
-- Examined record counts and data quality.
-- Prepared datasets for database ingestion and analysis.
+- Analyze transaction volume, value, success, and failure rates.
+- Identify fraud patterns across regions, merchants, and device types.
+- Investigate major transaction failure reasons.
+- Analyze customer, merchant, and transaction behavior.
+- Perform statistical analysis to evaluate relationships in the data.
+- Develop interactive dashboards to support business decision-making.
 
-### 2. SQL Database Design & Analysis
-- Designed a normalized relational database with 7 tables.
-- Implemented primary and foreign key relationships.
-- Developed SQL queries to analyze transaction performance, fraud patterns, customer behavior, and operational KPIs.
+## 🛠️ Tools & Technologies
 
-### 3. Python Analysis
-- Performed exploratory data analysis (EDA).
-- Analyzed transaction trends and fraud-related patterns.
-- Conducted statistical analysis and hypothesis testing.
-- Generated analytical insights to support business recommendations.
+| Tool | Purpose |
+|---|---|
+| Excel | Data validation and quality checks |
+| MySQL Workbench | Database design, data ingestion, and SQL analysis |
+| Python | Data preprocessing, EDA, and statistical analysis |
+| Pandas & NumPy | Data manipulation and numerical analysis |
+| Matplotlib & Seaborn | Data visualization |
+| SciPy | Statistical hypothesis testing |
+| Power BI | Interactive dashboards and business reporting |
+| Jupyter Notebook | Python analysis environment |
 
-### 4. Power BI Dashboard Development
-- Developed interactive dashboards for transaction performance and fraud analysis.
-- Visualized transaction trends, fraud patterns, and operational metrics.
-- Presented key findings through executive-level visualizations.
+## 📂 Dataset Overview
 
-## Key Areas of Analysis
-- Overall transaction performance
-- Monthly transaction trends
-- Transaction success and failure analysis
-- Fraud transaction patterns
-- Regional fraud analysis
-- Merchant and device-level fraud analysis
-- Customer behavior and risk analysis
-- Statistical relationships and hypothesis testing
+- 100,000 UPI transaction records
+- 7 relational tables
+- Customer and account information
+- Merchant and device information
+- Transaction history
+- Fraud alert history
+- Customer feedback data
 
-## Business Recommendations
-The analysis supports data-driven recommendations for:
-- Strengthening transaction monitoring.
-- Identifying high-risk transaction patterns.
-- Improving fraud detection practices.
-- Monitoring transaction failures and operational performance.
-- Supporting informed business decisions through analytical reporting.
+## 🔄 Project Workflow
 
-## Project Deliverables
+1. **Business Understanding:** Defined business questions, KPIs, and analytical hypotheses.
+2. **Data Validation:** Checked primary keys, foreign keys, missing values, and data consistency.
+3. **SQL Analysis:** Designed a relational database and performed business-focused SQL analysis.
+4. **Python Analysis:** Conducted exploratory data analysis, correlation analysis, and Chi-Square testing.
+5. **Power BI Dashboards:** Developed executive and fraud/operations dashboards.
+6. **Business Recommendations:** Translated analytical findings into actionable recommendations.
+
+## 📊 Key Business Findings
+
+| Metric | Result |
+|---|---:|
+| Total Transactions | 100,000 |
+| Successful Transactions | 92,140 |
+| Transaction Success Rate | 92.14% |
+| Failed Transactions | 5,870 |
+| Transaction Failure Rate | 5.87% |
+| Fraud Transactions | 2,000 |
+| Fraud Rate | 2.00% |
+| Fraud Amount | ₹84,713 |
+
+### Statistical Analysis
+
+- **Correlation Analysis:** The correlation coefficient between customer risk score and fraud occurrence was approximately **-0.0016**, indicating negligible linear correlation.
+- **Chi-Square Test:** The test between transaction status and device type produced a **p-value of 0.4306**. The null hypothesis was not rejected at the 0.05 significance level.
+
+## 📈 Power BI Dashboards
+
+### 1. Executive Dashboard
+
+Provides an overview of transaction performance, success rate, transaction trends, channel distribution, and fraud indicators.
+
+### 2. Operations & Fraud Analysis Dashboard
+
+Highlights fraud alerts, transaction failure reasons, high-risk merchant categories, and regional fraud distribution.
+
+## 📁 Repository Structure
+
+```text
+UPI-Transaction-Fraud-Analysis/
+│
+├── README.md
+│
+├── SQL/
+│   ├── 01_DDL_Validation.sql
+│   └── 02_Business_Analysis.sql
+│
+├── Python/
+│   ├── README.md
+│   └── UPI_Transaction_Python_Analysis.ipynb
+│
+├── Excel/
+│   ├── README.md
+│   └── Excel_Validation.xlsx
+│
+├── PowerBI/
+│   ├── README.md
+│   └── UPI Transaction Analysis - Power BI.pbix
+│
+├── Project_Screenshots/
+│   ├── 01_Executive View.png
+│   ├── 02_Fraud Analysis Dashboard.png
+│   ├── 03_Monthly_Transaction_Trend.png
+│   ├── 04_Monthly_Fraud_Trend_Analysis.png
+│   ├── 05_Regional_Fraud_Analysis.png
+│   ├── 06_Merchants_Fraud_Ratio.png
+│   ├── 07_Transaction_Failure_Analysis.png
+│   └── 08_Chi-Square_Transaction_Status_Device_Type.png
+│
+└── Reports/
+    ├── README.md
+    ├── Strategic_Insights_Recommendations_Report.pdf
+    ├── UPI_Transaction_Analysis_Report.pdf
+    └── UPI Transaction Analysis PPT.pptx
+```
+
+## 💡 Business Recommendations
+
+- **Strengthen Fraud Monitoring:** Prioritize fraud prevention across higher-risk merchant categories and regions.
+- **Improve Customer Awareness:** Educate users regarding secure UPI practices and correct PIN usage.
+- **Enhance System Reliability:** Work on reducing network-related transaction failures.
+- **Implement Device-Based Risk Controls:** Introduce proactive device monitoring to identify suspicious activities.
+- **Monitor Business Performance:** Use interactive dashboards for continuous performance monitoring.
+
+## 📦 Project Deliverables
+
 - SQL database design and business analysis scripts.
-- Python Jupyter Notebook.
-- Excel validation workbook.
+- Python Jupyter Notebook containing EDA and statistical analysis.
+- Excel data validation workbook.
 - Interactive Power BI dashboards.
-- Project analysis report.
+- Project screenshots.
+- Detailed project report.
 - Strategic insights and recommendations report.
+- Project presentation.
 
-## Project Context
-Career247 Data Analyst Capstone Project.
+## 👨‍💻 Author
 
-**Project:** UPI Transaction & Fraud Detection Analysis  
-**Author:** Yazdan Reyaz
+**Yazdan Reyaz**
+
+Data Analytics | SQL | Python | Excel | Power BI
+
+**Programme:** Data Analytics with GenAI
+
+**Training Institute:** Career247
+
+---
+
+*This project was completed as part of the Career247 Data Analytics with GenAI capstone programme.*
