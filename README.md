@@ -75,10 +75,12 @@ This project analyzes **100,000 UPI transaction records** across **7 interconnec
 ### 1. Executive Dashboard
 
 Provides an overview of transaction performance, success rate, transaction trends, channel distribution, and fraud indicators.
+![Executive Dashboard](Project_Screenshots/01_Executive_Dashboard_View.png)
 
 ### 2. Operations & Fraud Analysis Dashboard
 
 Highlights fraud alerts, transaction failure reasons, high-risk merchant categories, and regional fraud distribution.
+![Fraud Analysis Dashboard](Project_Screenshots/02_Fraud_Analysis_Dashboard.png)
 
 ## 📁 Repository Structure
 
